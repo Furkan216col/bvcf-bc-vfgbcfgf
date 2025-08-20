@@ -1,0 +1,81 @@
+{
+  "pages": {
+    "/not-found": [
+      "static/chunks/webpack-f829b1e19f8927ce.js",
+      "static/chunks/4bd1b696-18452535c1c4862d.js",
+      "static/chunks/684-8c7f7c22671a5a40.js",
+      "static/chunks/main-app-612af6cc55f27905.js",
+      "static/chunks/app/not-found-af321ac63368ceed.js"
+    ],
+    "/_not-found/page": [
+      "static/chunks/webpack-f829b1e19f8927ce.js",
+      "static/chunks/4bd1b696-18452535c1c4862d.js",
+      "static/chunks/684-8c7f7c22671a5a40.js",
+      "static/chunks/main-app-612af6cc55f27905.js",
+      "static/chunks/app/_not-found/page-5ba53b3d4445f570.js"
+    ],
+    "/layout": [
+      "static/chunks/webpack-f829b1e19f8927ce.js",
+      "static/chunks/4bd1b696-18452535c1c4862d.js",
+      "static/chunks/684-8c7f7c22671a5a40.js",
+      "static/chunks/main-app-612af6cc55f27905.js",
+      "static/css/8fff56e32d066e86.css",
+      "static/chunks/app/layout-3cdb5421523893de.js"
+    ],
+    "/gizlilik-politikasi/page": [
+      "static/chunks/webpack-f829b1e19f8927ce.js",
+      "static/chunks/4bd1b696-18452535c1c4862d.js",
+      "static/chunks/684-8c7f7c22671a5a40.js",
+      "static/chunks/main-app-612af6cc55f27905.js",
+      "static/chunks/874-337b4094b64e0ad0.js",
+      "static/chunks/app/gizlilik-politikasi/page-79809989a40ade60.js"
+    ],
+    "/kullanim-kosullari/page": [
+      "static/chunks/webpack-f829b1e19f8927ce.js",
+      "static/chunks/4bd1b696-18452535c1c4862d.js",
+      "static/chunks/684-8c7f7c22671a5a40.js",
+      "static/chunks/main-app-612af6cc55f27905.js",
+      "static/chunks/874-337b4094b64e0ad0.js",
+      "static/chunks/app/kullanim-kosullari/page-c11f04d7ab623843.js"
+    ],
+    "/iletisim/page": [
+      "static/chunks/webpack-f829b1e19f8927ce.js",
+      "static/chunks/4bd1b696-18452535c1c4862d.js",
+      "static/chunks/684-8c7f7c22671a5a40.js",
+      "static/chunks/main-app-612af6cc55f27905.js",
+      "static/chunks/app/iletisim/page-eaee080d48abca73.js"
+    ],
+    "/menu/page": [
+      "static/chunks/webpack-f829b1e19f8927ce.js",
+      "static/chunks/4bd1b696-18452535c1c4862d.js",
+      "static/chunks/684-8c7f7c22671a5a40.js",
+      "static/chunks/main-app-612af6cc55f27905.js",
+      "static/chunks/874-337b4094b64e0ad0.js",
+      "static/chunks/app/menu/page-87ec52bafd470ebc.js"
+    ],
+    "/cerez-politikasi/page": [
+      "static/chunks/webpack-f829b1e19f8927ce.js",
+      "static/chunks/4bd1b696-18452535c1c4862d.js",
+      "static/chunks/684-8c7f7c22671a5a40.js",
+      "static/chunks/main-app-612af6cc55f27905.js",
+      "static/chunks/874-337b4094b64e0ad0.js",
+      "static/chunks/app/cerez-politikasi/page-72b9b3bc73adc069.js"
+    ],
+    "/hakkimizda/page": [
+      "static/chunks/webpack-f829b1e19f8927ce.js",
+      "static/chunks/4bd1b696-18452535c1c4862d.js",
+      "static/chunks/684-8c7f7c22671a5a40.js",
+      "static/chunks/main-app-612af6cc55f27905.js",
+      "static/chunks/874-337b4094b64e0ad0.js",
+      "static/chunks/app/hakkimizda/page-14b303c55c37fbff.js"
+    ],
+    "/page": [
+      "static/chunks/webpack-f829b1e19f8927ce.js",
+      "static/chunks/4bd1b696-18452535c1c4862d.js",
+      "static/chunks/684-8c7f7c22671a5a40.js",
+      "static/chunks/main-app-612af6cc55f27905.js",
+      "static/chunks/874-337b4094b64e0ad0.js",
+      "static/chunks/app/page-42a4d44a292886d6.js"
+    ]
+  }
+}
